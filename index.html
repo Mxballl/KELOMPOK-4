@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Kasir</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistem Kasir</h1>
+        <div class="products">
+            <h2>Kelola Produk</h2>
+            <div class="add-product">
+                <input type="text" id="new-product-name" placeholder="Nama Produk">
+                <input type="number" id="new-product-price" placeholder="Harga">
+                <button id="add-product-btn">Tambah Produk</button>
+            </div>
+            <div class="product-list" id="product-list">
+                <!-- Produk akan dirender secara dinamis -->
+            </div>
+        </div>
+        <div class="cart">
+            <h2>Keranjang Belanja</h2>
+            <ul id="cart-items"></ul>
+            <div class="total">
+                <strong>Total: Rp <span id="total-price">0</span></strong>
+            </div>
+            <button id="clear-cart-btn">Bersihkan Keranjang</button>
+            <button id="checkout-btn">Checkout</button>
+        </div>
+        <button id="view-history-btn">Lihat Riwayat Pembelian</button>
+    </div>
+
+    <!-- Modal untuk Kalkulator Pembayaran -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Kalkulator Pembayaran</h2>
+            <p>Total Belanja: Rp <span id="modal-total">0</span></p>
+            <table>
+                <tr>
+                    <td>Jumlah Dibayar:</td>
+                    <td><input type="text" id="paid-amount" placeholder="0"></td>
+                </tr>
+            </table>
+            <button id="calculate-change-btn">OK</button>
+            <p id="change-result"></p>
+            <button id="confirm-payment-btn">Konfirmasi Pembayaran</button>
+        </div>
+    </div>
+
+    <!-- Modal untuk Riwayat Pembelian -->
+    <div id="history-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Riwayat Pembelian</h2>
+            <ul id="history-items"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
